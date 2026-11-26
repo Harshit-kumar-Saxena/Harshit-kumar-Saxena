@@ -93,8 +93,8 @@ Working on autonomous robotic vehicles for real-world applications.
 | Project | Description |
 |---------|-------------|
 | [Autonomous Mobile Robot](https://github.com/Harshit-kumar-Saxena/AMR) | ROS 2-based autonomous mobile robot with mapping and navigation |
-| [Autonomous Object Following](https://github.com/Harshit-kumar-Saxena/Autonomous_object_following) | Real-time robotic object tracking and following using OpenCV |
-
+| [Dynamic Obstacle Avoidance](https://github.com/Harshit-kumar-Saxena/Dynamic-obstacle-avoidance-mpc) | Autonomous navigation with trajectory tracking, Bézier path smoothing, adaptive velocity control and dynamic obstacle avoidance | ROS 2, C++, LiDAR, Gazebo |
+| [Vishwakarma Awards - VLA Robotic Arm](https://github.com/Harshit-kumar-Saxena/Vishwakarma_awards) | Intelligent robotic arm for pick-and-place tasks using Vision-Language-Action (VLA) models | ROS 2, VLA, Robotic Manipulation |
 ---
 
 ## 🌐 Open Source Interests
